@@ -1,0 +1,20 @@
+{
+  "name": "hugo-agent-builder-v2",
+  "interface": {
+    "displayName": "Hugo Agent Builder v2"
+  },
+  "plugins": [
+    {
+      "name": "hugo-agent-pipeline",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hugo-agent-pipeline"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
