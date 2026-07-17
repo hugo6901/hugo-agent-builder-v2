@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hugo Agent Builder v2"
+  short_description: "Build and review Claude or Codex custom agents"
+  default_prompt: "Use $hugo-agent-builder-v2 to create or review a custom agent definition."
+
+policy:
+  allow_implicit_invocation: false

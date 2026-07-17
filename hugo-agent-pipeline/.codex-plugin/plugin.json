@@ -1,0 +1,22 @@
+{
+  "name": "hugo-agent-pipeline",
+  "version": "1.0.0",
+  "description": "Build and review Claude or Codex custom agents and create portable Agent Skills through native skill-creator plus Hugo quality review.",
+  "author": {
+    "name": "Hugo Agent Builder Contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hugo Agent Pipeline",
+    "shortDescription": "Agent builder and portable Skill quality pipeline.",
+    "longDescription": "Build and review Claude Code or Codex custom agents with Hugo Agent Builder v2, or create portable Agent Skills with the native skill-creator followed by a bounded Hugo quality gate.",
+    "developerName": "Hugo Agent Builder Contributors",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Create a portable Skill and run the Hugo quality gate.",
+      "Build a safe Claude or Codex custom agent.",
+      "Review this Agent Skill for release readiness."
+    ]
+  }
+}
