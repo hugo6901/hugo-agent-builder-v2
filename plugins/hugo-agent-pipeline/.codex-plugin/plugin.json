@@ -3,8 +3,12 @@
   "version": "1.0.0",
   "description": "Build and review Claude or Codex custom agents and create portable Agent Skills through native skill-creator plus Hugo quality review.",
   "author": {
-    "name": "Hugo Agent Builder Contributors"
+    "name": "Hugo Agent Builder Contributors",
+    "url": "https://github.com/hugo6901"
   },
+  "homepage": "https://github.com/hugo6901/hugo-agent-builder-v2",
+  "repository": "https://github.com/hugo6901/hugo-agent-builder-v2",
+  "keywords": ["agents", "skills", "quality", "codex", "claude"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Hugo Agent Pipeline",
